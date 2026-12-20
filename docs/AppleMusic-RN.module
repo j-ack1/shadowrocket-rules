@@ -1,0 +1,15 @@
+#!name=Apple Music 专用 RN
+#!url=https://raw.githubusercontent.com/j-ack1/shadowrocket-rules/jack-shadowrocket/docs/AppleMusic-RN.module
+#!desc=开启走 RN，关闭由 Apple 影音基础直连接管
+
+[Proxy Group]
+Music-RN = url-test, policy-regex-filter=(?i)^RN-, url=https://www.gstatic.com/generate_204, interval=600, tolerance=50
+
+[Rule]
+DOMAIN-SUFFIX,music.apple.com,Music-RN
+DOMAIN-SUFFIX,applemusic.com,Music-RN
+DOMAIN-SUFFIX,audio.itunes.apple.com,Music-RN
+DOMAIN-SUFFIX,streamingaudio.itunes.apple.com,Music-RN
+DOMAIN-SUFFIX,aod.itunes.apple.com,Music-RN
+DOMAIN-SUFFIX,buy.music.apple.com,Music-RN
+DOMAIN-SUFFIX,itunesradio.itunes.apple.com,Music-RN
