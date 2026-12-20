@@ -1,0 +1,18 @@
+#!name=Apple TV 专用 RN
+#!url=https://raw.githubusercontent.com/j-ack1/shadowrocket-rules/jack-shadowrocket/docs/AppleTV-RN.module
+#!desc=开启走 RN，关闭由 Apple 影音基础直连接管
+
+[Proxy Group]
+TV-RN = url-test, policy-regex-filter=(?i)^RN-, url=https://www.gstatic.com/generate_204, interval=600, tolerance=50
+
+[Rule]
+DOMAIN-SUFFIX,tv.apple.com,TV-RN
+DOMAIN-SUFFIX,tvapp.apple.com,TV-RN
+DOMAIN-SUFFIX,tv.apple.com.edgekey.net,TV-RN
+DOMAIN-SUFFIX,uts-api.itunes.apple.com,TV-RN
+DOMAIN-SUFFIX,play.itunes.apple.com,TV-RN
+DOMAIN-SUFFIX,np-edge.itunes.apple.com,TV-RN
+DOMAIN-SUFFIX,hls.itunes.apple.com,TV-RN
+DOMAIN-SUFFIX,hls-amt.itunes.apple.com,TV-RN
+DOMAIN-SUFFIX,apple-tv-plus.com,TV-RN
+DOMAIN-SUFFIX,amp-api.videos.apple.com,TV-RN
