@@ -5,7 +5,7 @@
 [Rule]
 DOMAIN-SUFFIX,localhost,DIRECT
 DOMAIN-SUFFIX,local,DIRECT
-DOMAIN,dl.hostbuf.com,PROXY
+DOMAIN,dl.hostbuf.com,自建出口
 DOMAIN-SUFFIX,chatgpt.com,ChatGPT
 DOMAIN-SUFFIX,openai.com,ChatGPT
 DOMAIN-SUFFIX,oaistatic.com,ChatGPT
@@ -48,37 +48,37 @@ DOMAIN-SUFFIX,youtubei.googleapis.com,YouTube
 DOMAIN-SUFFIX,youtube.googleapis.com,YouTube
 DOMAIN-SUFFIX,yt3.ggpht.com,YouTube
 DOMAIN-SUFFIX,youtubekids.com,YouTube
-DOMAIN-SUFFIX,tv.apple.com,Apple TV
-DOMAIN-SUFFIX,tvapp.apple.com,Apple TV
-DOMAIN-SUFFIX,tv.apple.com.edgekey.net,Apple TV
-DOMAIN-SUFFIX,uts-api.itunes.apple.com,Apple TV
-DOMAIN-SUFFIX,play.itunes.apple.com,Apple TV
-DOMAIN-SUFFIX,np-edge.itunes.apple.com,Apple TV
-DOMAIN-SUFFIX,hls.itunes.apple.com,Apple TV
-DOMAIN-SUFFIX,hls-amt.itunes.apple.com,Apple TV
-DOMAIN-SUFFIX,apple-tv-plus.com,Apple TV
-DOMAIN-SUFFIX,music.apple.com,Apple Music
-DOMAIN-SUFFIX,applemusic.com,Apple Music
-DOMAIN-SUFFIX,audio.itunes.apple.com,Apple Music
-DOMAIN-SUFFIX,streamingaudio.itunes.apple.com,Apple Music
-DOMAIN-SUFFIX,aod.itunes.apple.com,Apple Music
-DOMAIN-SUFFIX,buy.music.apple.com,Apple Music
-DOMAIN-SUFFIX,itunesradio.itunes.apple.com,Apple Music
-DOMAIN-SUFFIX,apps.apple.com,App Store
-DOMAIN-SUFFIX,appstore.com,App Store
-DOMAIN-SUFFIX,apps.mzstatic.com,App Store
-DOMAIN-SUFFIX,itunes.apple.com,App Store
-DOMAIN-SUFFIX,icloud.com,iCloud
-DOMAIN-SUFFIX,icloud.com.cn,iCloud
-DOMAIN-SUFFIX,icloud-content.com,iCloud
-DOMAIN-SUFFIX,me.com,iCloud
-DOMAIN-SUFFIX,apple-cloudkit.com,iCloud
-DOMAIN-SUFFIX,apple.com,Apple 其他
-DOMAIN-SUFFIX,apple.com.cn,Apple 其他
-DOMAIN-SUFFIX,mzstatic.com,Apple 其他
-DOMAIN-SUFFIX,cdn-apple.com,Apple 其他
-DOMAIN-SUFFIX,aaplimg.com,Apple 其他
-DOMAIN-SUFFIX,apple-dns.net,Apple 其他
+DOMAIN-SUFFIX,tv.apple.com,DIRECT
+DOMAIN-SUFFIX,tvapp.apple.com,DIRECT
+DOMAIN-SUFFIX,tv.apple.com.edgekey.net,DIRECT
+DOMAIN-SUFFIX,uts-api.itunes.apple.com,DIRECT
+DOMAIN-SUFFIX,play.itunes.apple.com,DIRECT
+DOMAIN-SUFFIX,np-edge.itunes.apple.com,DIRECT
+DOMAIN-SUFFIX,hls.itunes.apple.com,DIRECT
+DOMAIN-SUFFIX,hls-amt.itunes.apple.com,DIRECT
+DOMAIN-SUFFIX,apple-tv-plus.com,DIRECT
+DOMAIN-SUFFIX,music.apple.com,DIRECT
+DOMAIN-SUFFIX,applemusic.com,DIRECT
+DOMAIN-SUFFIX,audio.itunes.apple.com,DIRECT
+DOMAIN-SUFFIX,streamingaudio.itunes.apple.com,DIRECT
+DOMAIN-SUFFIX,aod.itunes.apple.com,DIRECT
+DOMAIN-SUFFIX,buy.music.apple.com,DIRECT
+DOMAIN-SUFFIX,itunesradio.itunes.apple.com,DIRECT
+DOMAIN-SUFFIX,apps.apple.com,DIRECT
+DOMAIN-SUFFIX,appstore.com,DIRECT
+DOMAIN-SUFFIX,apps.mzstatic.com,DIRECT
+DOMAIN-SUFFIX,itunes.apple.com,DIRECT
+DOMAIN-SUFFIX,icloud.com,DIRECT
+DOMAIN-SUFFIX,icloud.com.cn,DIRECT
+DOMAIN-SUFFIX,icloud-content.com,DIRECT
+DOMAIN-SUFFIX,me.com,DIRECT
+DOMAIN-SUFFIX,apple-cloudkit.com,DIRECT
+DOMAIN-SUFFIX,apple.com,DIRECT
+DOMAIN-SUFFIX,apple.com.cn,DIRECT
+DOMAIN-SUFFIX,mzstatic.com,DIRECT
+DOMAIN-SUFFIX,cdn-apple.com,DIRECT
+DOMAIN-SUFFIX,aaplimg.com,DIRECT
+DOMAIN-SUFFIX,apple-dns.net,DIRECT
 DOMAIN-SUFFIX,netflix.com,Netflix
 DOMAIN-SUFFIX,netflix.net,Netflix
 DOMAIN-SUFFIX,nflxvideo.net,Netflix
@@ -195,10 +195,10 @@ DOMAIN-SUFFIX,xboxlive.com,游戏平台
 DOMAIN-SUFFIX,playstation.com,游戏平台
 DOMAIN-SUFFIX,nintendo.com,游戏平台
 DOMAIN-SUFFIX,battle.net,游戏平台
-DOMAIN-SUFFIX,bilibili.com,国内影音
-DOMAIN-SUFFIX,bilivideo.com,国内影音
-DOMAIN-SUFFIX,hdslb.com,国内影音
-DOMAIN-SUFFIX,iqiyi.com,国内影音
-DOMAIN-SUFFIX,youku.com,国内影音
-DOMAIN-SUFFIX,v.qq.com,国内影音
-DOMAIN-SUFFIX,douyin.com,国内影音
+DOMAIN-SUFFIX,bilibili.com,DIRECT
+DOMAIN-SUFFIX,bilivideo.com,DIRECT
+DOMAIN-SUFFIX,hdslb.com,DIRECT
+DOMAIN-SUFFIX,iqiyi.com,DIRECT
+DOMAIN-SUFFIX,youku.com,DIRECT
+DOMAIN-SUFFIX,v.qq.com,DIRECT
+DOMAIN-SUFFIX,douyin.com,DIRECT
