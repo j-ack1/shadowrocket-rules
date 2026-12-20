@@ -48,22 +48,22 @@ DOMAIN-SUFFIX,youtubei.googleapis.com,YouTube
 DOMAIN-SUFFIX,youtube.googleapis.com,YouTube
 DOMAIN-SUFFIX,yt3.ggpht.com,YouTube
 DOMAIN-SUFFIX,youtubekids.com,YouTube
-DOMAIN-SUFFIX,tv.apple.com,DIRECT
-DOMAIN-SUFFIX,tvapp.apple.com,DIRECT
-DOMAIN-SUFFIX,tv.apple.com.edgekey.net,DIRECT
-DOMAIN-SUFFIX,uts-api.itunes.apple.com,DIRECT
-DOMAIN-SUFFIX,play.itunes.apple.com,DIRECT
-DOMAIN-SUFFIX,np-edge.itunes.apple.com,DIRECT
-DOMAIN-SUFFIX,hls.itunes.apple.com,DIRECT
-DOMAIN-SUFFIX,hls-amt.itunes.apple.com,DIRECT
-DOMAIN-SUFFIX,apple-tv-plus.com,DIRECT
-DOMAIN-SUFFIX,music.apple.com,DIRECT
-DOMAIN-SUFFIX,applemusic.com,DIRECT
-DOMAIN-SUFFIX,audio.itunes.apple.com,DIRECT
-DOMAIN-SUFFIX,streamingaudio.itunes.apple.com,DIRECT
-DOMAIN-SUFFIX,aod.itunes.apple.com,DIRECT
-DOMAIN-SUFFIX,buy.music.apple.com,DIRECT
-DOMAIN-SUFFIX,itunesradio.itunes.apple.com,DIRECT
+DOMAIN-SUFFIX,tv.apple.com,Apple TV
+DOMAIN-SUFFIX,tvapp.apple.com,Apple TV
+DOMAIN-SUFFIX,tv.apple.com.edgekey.net,Apple TV
+DOMAIN-SUFFIX,uts-api.itunes.apple.com,Apple TV
+DOMAIN-SUFFIX,play.itunes.apple.com,Apple TV
+DOMAIN-SUFFIX,np-edge.itunes.apple.com,Apple TV
+DOMAIN-SUFFIX,hls.itunes.apple.com,Apple TV
+DOMAIN-SUFFIX,hls-amt.itunes.apple.com,Apple TV
+DOMAIN-SUFFIX,apple-tv-plus.com,Apple TV
+DOMAIN-SUFFIX,music.apple.com,Apple Music
+DOMAIN-SUFFIX,applemusic.com,Apple Music
+DOMAIN-SUFFIX,audio.itunes.apple.com,Apple Music
+DOMAIN-SUFFIX,streamingaudio.itunes.apple.com,Apple Music
+DOMAIN-SUFFIX,aod.itunes.apple.com,Apple Music
+DOMAIN-SUFFIX,buy.music.apple.com,Apple Music
+DOMAIN-SUFFIX,itunesradio.itunes.apple.com,Apple Music
 DOMAIN-SUFFIX,apps.apple.com,DIRECT
 DOMAIN-SUFFIX,appstore.com,DIRECT
 DOMAIN-SUFFIX,apps.mzstatic.com,DIRECT
