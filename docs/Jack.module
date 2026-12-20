@@ -1,0 +1,204 @@
+#!name=Jack 服务分流
+#!desc=配合 Jack.conf 使用，置于通用直连和代理模块之前
+#!url=https://raw.githubusercontent.com/j-ack1/shadowrocket-rules/jack-shadowrocket/docs/Jack.module
+
+[Rule]
+DOMAIN-SUFFIX,localhost,DIRECT
+DOMAIN-SUFFIX,local,DIRECT
+DOMAIN,dl.hostbuf.com,PROXY
+DOMAIN-SUFFIX,chatgpt.com,ChatGPT
+DOMAIN-SUFFIX,openai.com,ChatGPT
+DOMAIN-SUFFIX,oaistatic.com,ChatGPT
+DOMAIN-SUFFIX,oaiusercontent.com,ChatGPT
+DOMAIN-SUFFIX,sora.com,ChatGPT
+DOMAIN-SUFFIX,chat.com,ChatGPT
+DOMAIN-SUFFIX,claude.ai,Claude
+DOMAIN-SUFFIX,anthropic.com,Claude
+DOMAIN-SUFFIX,claude.com,Claude
+DOMAIN-SUFFIX,claudeusercontent.com,Claude
+DOMAIN-SUFFIX,gemini.google.com,Gemini
+DOMAIN-SUFFIX,aistudio.google.com,Gemini
+DOMAIN-SUFFIX,generativelanguage.googleapis.com,Gemini
+DOMAIN-SUFFIX,notebooklm.google.com,Gemini
+DOMAIN-SUFFIX,ai.google.dev,Gemini
+DOMAIN-SUFFIX,bard.google.com,Gemini
+DOMAIN-SUFFIX,copilot.microsoft.com,Copilot
+DOMAIN-SUFFIX,githubcopilot.com,Copilot
+DOMAIN-SUFFIX,copilot.github.com,Copilot
+DOMAIN-SUFFIX,grok.com,Grok
+DOMAIN-SUFFIX,x.ai,Grok
+DOMAIN-SUFFIX,perplexity.ai,Perplexity
+DOMAIN-SUFFIX,pplx.ai,Perplexity
+DOMAIN-SUFFIX,poe.com,其他 AI
+DOMAIN-SUFFIX,huggingface.co,其他 AI
+DOMAIN-SUFFIX,hf.co,其他 AI
+DOMAIN-SUFFIX,cursor.com,其他 AI
+DOMAIN-SUFFIX,cursor.sh,其他 AI
+DOMAIN-SUFFIX,mistral.ai,其他 AI
+DOMAIN-SUFFIX,cohere.com,其他 AI
+DOMAIN-SUFFIX,midjourney.com,其他 AI
+DOMAIN-SUFFIX,music.youtube.com,YouTube Music
+DOMAIN-SUFFIX,music.youtube.googleapis.com,YouTube Music
+DOMAIN-SUFFIX,youtube.com,YouTube
+DOMAIN-SUFFIX,googlevideo.com,YouTube
+DOMAIN-SUFFIX,youtu.be,YouTube
+DOMAIN-SUFFIX,ytimg.com,YouTube
+DOMAIN-SUFFIX,youtube-nocookie.com,YouTube
+DOMAIN-SUFFIX,youtubei.googleapis.com,YouTube
+DOMAIN-SUFFIX,youtube.googleapis.com,YouTube
+DOMAIN-SUFFIX,yt3.ggpht.com,YouTube
+DOMAIN-SUFFIX,youtubekids.com,YouTube
+DOMAIN-SUFFIX,tv.apple.com,Apple TV
+DOMAIN-SUFFIX,tvapp.apple.com,Apple TV
+DOMAIN-SUFFIX,tv.apple.com.edgekey.net,Apple TV
+DOMAIN-SUFFIX,uts-api.itunes.apple.com,Apple TV
+DOMAIN-SUFFIX,play.itunes.apple.com,Apple TV
+DOMAIN-SUFFIX,np-edge.itunes.apple.com,Apple TV
+DOMAIN-SUFFIX,hls.itunes.apple.com,Apple TV
+DOMAIN-SUFFIX,hls-amt.itunes.apple.com,Apple TV
+DOMAIN-SUFFIX,apple-tv-plus.com,Apple TV
+DOMAIN-SUFFIX,music.apple.com,Apple Music
+DOMAIN-SUFFIX,applemusic.com,Apple Music
+DOMAIN-SUFFIX,audio.itunes.apple.com,Apple Music
+DOMAIN-SUFFIX,streamingaudio.itunes.apple.com,Apple Music
+DOMAIN-SUFFIX,aod.itunes.apple.com,Apple Music
+DOMAIN-SUFFIX,buy.music.apple.com,Apple Music
+DOMAIN-SUFFIX,itunesradio.itunes.apple.com,Apple Music
+DOMAIN-SUFFIX,apps.apple.com,App Store
+DOMAIN-SUFFIX,appstore.com,App Store
+DOMAIN-SUFFIX,apps.mzstatic.com,App Store
+DOMAIN-SUFFIX,itunes.apple.com,App Store
+DOMAIN-SUFFIX,icloud.com,iCloud
+DOMAIN-SUFFIX,icloud.com.cn,iCloud
+DOMAIN-SUFFIX,icloud-content.com,iCloud
+DOMAIN-SUFFIX,me.com,iCloud
+DOMAIN-SUFFIX,apple-cloudkit.com,iCloud
+DOMAIN-SUFFIX,apple.com,Apple 其他
+DOMAIN-SUFFIX,apple.com.cn,Apple 其他
+DOMAIN-SUFFIX,mzstatic.com,Apple 其他
+DOMAIN-SUFFIX,cdn-apple.com,Apple 其他
+DOMAIN-SUFFIX,aaplimg.com,Apple 其他
+DOMAIN-SUFFIX,apple-dns.net,Apple 其他
+DOMAIN-SUFFIX,netflix.com,Netflix
+DOMAIN-SUFFIX,netflix.net,Netflix
+DOMAIN-SUFFIX,nflxvideo.net,Netflix
+DOMAIN-SUFFIX,nflximg.net,Netflix
+DOMAIN-SUFFIX,nflximg.com,Netflix
+DOMAIN-SUFFIX,nflxso.net,Netflix
+DOMAIN-SUFFIX,nflxext.com,Netflix
+DOMAIN-SUFFIX,fast.com,Netflix
+DOMAIN-SUFFIX,disneyplus.com,Disney+
+DOMAIN-SUFFIX,disney-plus.net,Disney+
+DOMAIN-SUFFIX,bamgrid.com,Disney+
+DOMAIN-SUFFIX,dssott.com,Disney+
+DOMAIN-SUFFIX,disneypluscdn.com,Disney+
+DOMAIN-SUFFIX,primevideo.com,Prime Video
+DOMAIN-SUFFIX,amazonvideo.com,Prime Video
+DOMAIN-SUFFIX,aiv-cdn.net,Prime Video
+DOMAIN-SUFFIX,aiv-delivery.net,Prime Video
+DOMAIN-SUFFIX,max.com,Max
+DOMAIN-SUFFIX,hbomax.com,Max
+DOMAIN-SUFFIX,hbo.com,Max
+DOMAIN-SUFFIX,h264.io,Max
+DOMAIN-SUFFIX,spotify.com,Spotify
+DOMAIN-SUFFIX,scdn.co,Spotify
+DOMAIN-SUFFIX,spotifycdn.com,Spotify
+DOMAIN-SUFFIX,spotifycdn.net,Spotify
+DOMAIN-SUFFIX,tiktok.com,TikTok
+DOMAIN-SUFFIX,tiktokv.com,TikTok
+DOMAIN-SUFFIX,tiktokcdn.com,TikTok
+DOMAIN-SUFFIX,tiktokcdn-us.com,TikTok
+DOMAIN-SUFFIX,musical.ly,TikTok
+DOMAIN-SUFFIX,twitch.tv,Twitch
+DOMAIN-SUFFIX,ttvnw.net,Twitch
+DOMAIN-SUFFIX,jtvnw.net,Twitch
+DOMAIN-SUFFIX,twitchcdn.net,Twitch
+DOMAIN-SUFFIX,telegram.org,Telegram
+DOMAIN-SUFFIX,t.me,Telegram
+DOMAIN-SUFFIX,telegram.me,Telegram
+DOMAIN-SUFFIX,telegra.ph,Telegram
+DOMAIN-SUFFIX,telegram-cdn.org,Telegram
+DOMAIN-SUFFIX,whatsapp.com,WhatsApp
+DOMAIN-SUFFIX,whatsapp.net,WhatsApp
+DOMAIN-SUFFIX,wa.me,WhatsApp
+DOMAIN-SUFFIX,discord.com,Discord
+DOMAIN-SUFFIX,discord.gg,Discord
+DOMAIN-SUFFIX,discordapp.com,Discord
+DOMAIN-SUFFIX,discordapp.net,Discord
+DOMAIN-SUFFIX,discord.media,Discord
+DOMAIN-SUFFIX,x.com,X Twitter
+DOMAIN-SUFFIX,twitter.com,X Twitter
+DOMAIN-SUFFIX,twimg.com,X Twitter
+DOMAIN-SUFFIX,t.co,X Twitter
+DOMAIN-SUFFIX,instagram.com,Instagram
+DOMAIN-SUFFIX,cdninstagram.com,Instagram
+DOMAIN-SUFFIX,facebook.com,Facebook
+DOMAIN-SUFFIX,fbcdn.net,Facebook
+DOMAIN-SUFFIX,messenger.com,Facebook
+DOMAIN-SUFFIX,facebook.net,Facebook
+DOMAIN-SUFFIX,reddit.com,Reddit
+DOMAIN-SUFFIX,redd.it,Reddit
+DOMAIN-SUFFIX,redditmedia.com,Reddit
+DOMAIN-SUFFIX,redditstatic.com,Reddit
+DOMAIN-SUFFIX,mail.google.com,Gmail
+DOMAIN-SUFFIX,gmail.com,Gmail
+DOMAIN-SUFFIX,googlemail.com,Gmail
+DOMAIN-SUFFIX,drive.google.com,Google Drive
+DOMAIN-SUFFIX,docs.google.com,Google Drive
+DOMAIN-SUFFIX,drive.usercontent.google.com,Google Drive
+DOMAIN-SUFFIX,play.google.com,Google Play
+DOMAIN-SUFFIX,android.clients.google.com,Google Play
+DOMAIN-SUFFIX,gvt1.com,Google Play
+DOMAIN-SUFFIX,google.com,Google
+DOMAIN-SUFFIX,googleapis.com,Google
+DOMAIN-SUFFIX,gstatic.com,Google
+DOMAIN-SUFFIX,googleusercontent.com,Google
+DOMAIN-SUFFIX,google.co.jp,Google
+DOMAIN-SUFFIX,google.com.hk,Google
+DOMAIN-SUFFIX,googlevideo.cn,Google
+DOMAIN-SUFFIX,google.dev,Google
+DOMAIN-SUFFIX,ggpht.com,Google
+DOMAIN-SUFFIX,github.com,GitHub
+DOMAIN-SUFFIX,githubusercontent.com,GitHub
+DOMAIN-SUFFIX,githubassets.com,GitHub
+DOMAIN-SUFFIX,github.io,GitHub
+DOMAIN-SUFFIX,ghcr.io,GitHub
+DOMAIN-SUFFIX,docker.com,开发工具
+DOMAIN-SUFFIX,docker.io,开发工具
+DOMAIN-SUFFIX,npmjs.org,开发工具
+DOMAIN-SUFFIX,npmjs.com,开发工具
+DOMAIN-SUFFIX,pypi.org,开发工具
+DOMAIN-SUFFIX,pythonhosted.org,开发工具
+DOMAIN-SUFFIX,gitlab.com,开发工具
+DOMAIN-SUFFIX,stackoverflow.com,开发工具
+DOMAIN-SUFFIX,onedrive.com,OneDrive
+DOMAIN-SUFFIX,onedrive.live.com,OneDrive
+DOMAIN-SUFFIX,1drv.com,OneDrive
+DOMAIN-SUFFIX,1drv.ms,OneDrive
+DOMAIN-SUFFIX,sharepoint.com,OneDrive
+DOMAIN-SUFFIX,microsoft.com,Microsoft
+DOMAIN-SUFFIX,live.com,Microsoft
+DOMAIN-SUFFIX,office.com,Microsoft
+DOMAIN-SUFFIX,office365.com,Microsoft
+DOMAIN-SUFFIX,bing.com,Microsoft
+DOMAIN-SUFFIX,outlook.com,Microsoft
+DOMAIN-SUFFIX,microsoftonline.com,Microsoft
+DOMAIN-SUFFIX,windows.net,Microsoft
+DOMAIN-SUFFIX,steampowered.com,Steam
+DOMAIN-SUFFIX,steamcommunity.com,Steam
+DOMAIN-SUFFIX,steamstatic.com,Steam
+DOMAIN-SUFFIX,steamcontent.com,Steam
+DOMAIN-SUFFIX,steamserver.net,Steam
+DOMAIN-SUFFIX,epicgames.com,游戏平台
+DOMAIN-SUFFIX,xbox.com,游戏平台
+DOMAIN-SUFFIX,xboxlive.com,游戏平台
+DOMAIN-SUFFIX,playstation.com,游戏平台
+DOMAIN-SUFFIX,nintendo.com,游戏平台
+DOMAIN-SUFFIX,battle.net,游戏平台
+DOMAIN-SUFFIX,bilibili.com,国内影音
+DOMAIN-SUFFIX,bilivideo.com,国内影音
+DOMAIN-SUFFIX,hdslb.com,国内影音
+DOMAIN-SUFFIX,iqiyi.com,国内影音
+DOMAIN-SUFFIX,youku.com,国内影音
+DOMAIN-SUFFIX,v.qq.com,国内影音
+DOMAIN-SUFFIX,douyin.com,国内影音
