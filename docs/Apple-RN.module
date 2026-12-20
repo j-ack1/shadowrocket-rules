@@ -1,0 +1,26 @@
+#!name=Apple TV 和音乐分流
+#!url=https://raw.githubusercontent.com/j-ack1/shadowrocket-rules/jack-shadowrocket/docs/Apple-RN.module
+#!desc=Apple TV 和 Apple Music 分别选择 DIRECT 或 RN自动，放在通用模块之前
+
+[Proxy Group]
+RN自动 = url-test, policy-regex-filter=(?i)^RN-, url=https://www.gstatic.com/generate_204, interval=600, tolerance=50
+Apple TV = select, DIRECT, RN自动
+Apple Music = select, DIRECT, RN自动
+
+[Rule]
+DOMAIN-SUFFIX,tv.apple.com,Apple TV
+DOMAIN-SUFFIX,tvapp.apple.com,Apple TV
+DOMAIN-SUFFIX,tv.apple.com.edgekey.net,Apple TV
+DOMAIN-SUFFIX,uts-api.itunes.apple.com,Apple TV
+DOMAIN-SUFFIX,play.itunes.apple.com,Apple TV
+DOMAIN-SUFFIX,np-edge.itunes.apple.com,Apple TV
+DOMAIN-SUFFIX,hls.itunes.apple.com,Apple TV
+DOMAIN-SUFFIX,hls-amt.itunes.apple.com,Apple TV
+DOMAIN-SUFFIX,apple-tv-plus.com,Apple TV
+DOMAIN-SUFFIX,music.apple.com,Apple Music
+DOMAIN-SUFFIX,applemusic.com,Apple Music
+DOMAIN-SUFFIX,audio.itunes.apple.com,Apple Music
+DOMAIN-SUFFIX,streamingaudio.itunes.apple.com,Apple Music
+DOMAIN-SUFFIX,aod.itunes.apple.com,Apple Music
+DOMAIN-SUFFIX,buy.music.apple.com,Apple Music
+DOMAIN-SUFFIX,itunesradio.itunes.apple.com,Apple Music
